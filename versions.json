@@ -1,5 +1,5 @@
 {
-  "default": "v34-soft-ridge-curved-large",
+  "default": "v35-clean-bridge",
   "versions": [
     {
       "id": "v1-original",
@@ -9,10 +9,10 @@
       "locked": true
     },
     {
-      "id": "v34-soft-ridge-curved-large",
-      "label": "Updated Design (v34)",
-      "file": "./versions/v34-soft-ridge-curved-large.glb",
-      "notes": "Curved split shank with softly rounded sweeping knife-edge, top-only outer taper with full rounded bottom, and widened angled inside open-book panels",
+      "id": "v35-clean-bridge",
+      "label": "Updated Design (v35)",
+      "file": "./versions/v35-clean-bridge.glb",
+      "notes": "Curved split shank with softly rounded sweeping knife-edge, top-only outer taper with full rounded bottom, widened angled inside open-book panels, and clean flush bridge clearance",
       "locked": false
     }
   ]
