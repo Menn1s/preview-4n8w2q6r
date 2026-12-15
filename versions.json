@@ -1,0 +1,19 @@
+{
+  "default": "v34-soft-ridge-curved-large",
+  "versions": [
+    {
+      "id": "v1-original",
+      "label": "Original (127120-R)",
+      "file": "./127120-R.glb",
+      "notes": "Unmodified original model from jeweler",
+      "locked": true
+    },
+    {
+      "id": "v34-soft-ridge-curved-large",
+      "label": "Updated Design (v34)",
+      "file": "./versions/v34-soft-ridge-curved-large.glb",
+      "notes": "Curved split shank with softly rounded sweeping knife-edge, top-only outer taper with full rounded bottom, and widened angled inside open-book panels",
+      "locked": false
+    }
+  ]
+}
